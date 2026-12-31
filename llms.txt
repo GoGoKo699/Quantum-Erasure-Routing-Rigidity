@@ -1,0 +1,20 @@
+# What near-optimal quantum recovery reveals
+
+Can one infer how a nearly optimal lossy quantum memory distributes successful recoveries from its achieved probability?
+
+At independent survival p below one half, near-optimal heralded quantum recovery has success probabilities close in mean square to a lottery over single-carrier routes, even though every singleton can be useless.
+
+No preshared entanglement, arbitrary finite carriers, independent flagged survival p in (0,1/2), probabilities on a Choi test.
+
+## Reader routes
+
+- [Overview](README.md) gives the physical question and consequence.
+- [Science guide](science/README.md) orders the definitions, statements and proofs.
+- [Learning map](learning/README.md) connects the source to 30 milestones.
+- [Primary comparisons](references/README.md) separates prior results and contributions.
+- [Finite check](verification/README.md) specifies reproducible tests and limits.
+
+## Scientific questions in order
+
+1. [From disjoint receivers to an almost linear response](science/masks.md)
+2. [Positive weights, exact routing and its failure under perturbation](science/lottery.md)
