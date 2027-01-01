@@ -10,3 +10,7 @@ At independent survival p below one half, near-optimal heralded quantum recovery
 No preshared entanglement, arbitrary finite carriers, independent flagged survival p in (0,1/2), probabilities on a Choi test.
 
 [Overview](../README.md) · [Learning path](../learning/README.md) · [Sources and comparisons](../references/README.md) · [Finite test](../verification/README.md)
+
+## [Which routes survive unequal erasures?](unequal-links.md)
+
+For independent unequal survival probabilities below one half, every near-optimal recovery has a lottery profile with only a small weighted penalty for using worse links.

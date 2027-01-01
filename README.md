@@ -21,6 +21,12 @@ The value p for perfect accepted transmissions is an established bound. The ques
 
 Run `python3 verification/check.py` at the repository root. The [verification guide](verification/README.md) describes the finite calculation and its limits.
 
+## Which routes survive unequal erasures?
+
+For independent unequal survival probabilities below one half, every near-optimal recovery has a lottery profile with only a small weighted penalty for using worse links.
+
+[Derivation and scope](science/unequal-links.md) · [Worked example](learning/README.md#unequal-links) · [Finite check](verification/check_unequal_links.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
