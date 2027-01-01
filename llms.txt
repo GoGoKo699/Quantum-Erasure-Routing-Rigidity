@@ -18,3 +18,7 @@ No preshared entanglement, arbitrary finite carriers, independent flagged surviv
 
 1. [From disjoint receivers to an almost linear response](science/masks.md)
 2. [Positive weights, exact routing and its failure under perturbation](science/lottery.md)
+
+Which routes survive unequal erasures?
+For independent unequal survival probabilities below one half, every near-optimal recovery has a lottery profile with only a small weighted penalty for using worse links.
+Read science/unequal-links.md for the proof, learning/README.md for the exercise and verification/README.md for the check.

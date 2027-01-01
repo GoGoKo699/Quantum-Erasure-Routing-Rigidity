@@ -19,3 +19,9 @@ Bell norms verified
 ```
 
 [Calculation](check.py) · [Assumptions and analytical proofs](../science/README.md)
+
+## Which routes survive unequal erasures?
+
+[Proof](../science/unequal-links.md)
+
+Run `python3 verification/check_unequal_links.py` from the repository root using Python 3.10 or later. The test enumerates the disjoint-mask coupling, checks the heterogeneous product spectrum and shows that charging only nonlinear degrees misses a suboptimal one-carrier route. The final line is `OK`. The finite test illustrates the argument. The general guarantee follows from the proof.

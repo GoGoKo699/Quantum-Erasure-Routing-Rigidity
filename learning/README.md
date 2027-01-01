@@ -75,3 +75,13 @@ Each step builds on the preceding one unless it names a different starting point
 The textbook associates a channel with a matrix whose trace for a trace-preserving map equals the input dimension. Here the normalized Bell vector divides that matrix by d. An accepted channel therefore has trace equal to its success probability. A rank-one Bell Choi matrix fixes even the off-diagonal inputs. Once this is clear, the new issue is how the probabilities of many alternative instruments fit together, which is why the coupling uses two disjoint survivor sets.
 
 [Overview](../README.md) · [Scientific account](../science/README.md) · [Finite calculation](../verification/README.md)
+
+<a name="unequal-links"></a>
+
+## Which routes survive unequal erasures?
+
+Suppose a unique best link survives with probability 0.4 and every other link survives with probability at most 0.3. What happens to the lottery as both deficit and error vanish?
+
+**Solution.** Every unit of weight outside the best link costs at least 0.1 in expected survival. Hence its total weight tends to zero and the acceptance profile converges in mean square to the best link's indicator. No guarantee on a single exceptionally unlikely mask follows.
+
+[Full argument](../science/unequal-links.md) · [Check the calculation](../verification/check_unequal_links.py)
